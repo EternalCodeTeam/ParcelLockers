@@ -27,7 +27,7 @@ object Versions {
     const val VAULT_API = "1.7.1"
 
     const val DISCORD4J = "3.3.3"
-    const val DISCORDSRV = "1.30.5"
+    const val DISCORDSRV = "1.30.6"
 
     const val JUNIT = "6.1.3"
     const val TESTCONTAINERS = "1.21.4"
