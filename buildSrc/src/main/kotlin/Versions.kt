@@ -12,7 +12,7 @@ object Versions {
     const val HIKARICP = "7.1.0"
     const val ORMLITE = "6.1"
     const val H2 = "2.6.260"
-    const val POSTGRESQL = "42.7.14"
+    const val POSTGRESQL = "42.7.15"
 
     const val LOMBOK = "1.18.48"
     const val JETBRAINS_ANNOTATIONS = "26.1.0"
@@ -32,5 +32,5 @@ object Versions {
     const val JUNIT = "6.1.3"
     const val TESTCONTAINERS = "1.21.4"
     const val MYSQL_CONNECTOR = "8.0.33"
-    const val MOCKITO = "5.24.0"
+    const val MOCKITO = "5.25.0"
 }
