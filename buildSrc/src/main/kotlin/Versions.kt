@@ -11,7 +11,7 @@ object Versions {
 
     const val HIKARICP = "7.1.0"
     const val ORMLITE = "6.1"
-    const val H2 = "2.5.252"
+    const val H2 = "2.6.260"
     const val POSTGRESQL = "42.7.14"
 
     const val LOMBOK = "1.18.48"
