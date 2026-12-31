@@ -12,7 +12,7 @@ object Versions {
     const val HIKARICP = "7.1.0"
     const val ORMLITE = "6.1"
     const val H2 = "2.5.252"
-    const val POSTGRESQL = "42.7.14"
+    const val POSTGRESQL = "42.7.15"
 
     const val LOMBOK = "1.18.48"
     const val JETBRAINS_ANNOTATIONS = "26.1.0"
@@ -26,7 +26,7 @@ object Versions {
     const val CAFFEINE = "3.3.1"
     const val VAULT_API = "1.7.1"
 
-    const val DISCORD4J = "3.3.3"
+    const val DISCORD4J = "3.3.4"
     const val DISCORDSRV = "1.30.5"
 
     const val JUNIT = "6.1.3"
